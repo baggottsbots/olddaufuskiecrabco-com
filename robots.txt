@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://baggottsbots.github.io/olddaufuskiecrabco-com/sitemap.xml
+Sitemap: https://olddaufuskiecrabco.com/sitemap.xml
